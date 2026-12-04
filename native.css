@@ -1,4 +1,4 @@
-:root {
+@font-face{font-family:"Manrope Variable";src:url(./manrope-latin-wght-normal.woff2);font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"Inter Variable";src:url(./inter-latin-wght-normal.woff2);font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:"STIX Two Text";src:url(./stix-two-text-latin-500-normal.woff2);font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"STIX Two Text";src:url(./stix-two-text-latin-400-italic.woff2);font-weight:400;font-style:italic;font-display:swap}:root {
   --paper: #f3f6f7;
   --ink: #142d3b;
   --muted: #5d717c;
